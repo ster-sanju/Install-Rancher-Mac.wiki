@@ -23,3 +23,9 @@ Double-click the DMG file.
 * Navigate to the Applications folder and double-click the Rancher Desktop to launch 
 ![](https://github.com/ster-sanju/Install-Rancher-Mac/blob/main/Images/Instal-rancher2.png) 
 
+###  Step 3: 
+* After successfully 
+* Navigate to the Applications folder and double-click the Rancher Desktop to launch 
+![](https://github.com/ster-sanju/Install-Rancher-Mac/blob/main/Images/Instal-rancher2.png) 
+
+### Issues : In Macbook pro there was an issue with Length --> Refered this issue solved [issue 797](https://github.com/rancher-sandbox/rancher-desktop/issues/797)
