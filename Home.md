@@ -20,6 +20,6 @@ Double-click the DMG file.
 
 ###  Step 2: 
 * Drag and Drop the Rancher Icon in to Application
-![Select your Desktop environment](https://github.com/ster-sanju/Install-Rancher-Mac/blob/main/Images/Install-Rancher.png)
-* Navigate to the Applications folder and double-click the Rancher Desktop to launch  
+* Navigate to the Applications folder and double-click the Rancher Desktop to launch 
+![](https://github.com/ster-sanju/Install-Rancher-Mac/blob/main/Images/Instal-rancher2.png) 
 
